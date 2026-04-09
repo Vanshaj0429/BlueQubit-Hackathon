@@ -1,0 +1,88 @@
+{
+  "hackathon": "BlueQubit Peaked Circuit Challenge",
+  "events": [
+    "MIT iQuHACK 2026 (30th globally)",
+    "Yale Peaked Quantum Hackathon 2026 (5th globally)"
+  ],
+  "final_rank": "5th globally (Yale)",
+  "results": {
+    "P1": {
+      "name": "Little Dimple",
+      "qubits": 4,
+      "bitstring": "1001",
+      "confidence_pct": 100.0,
+      "method": "statevector"
+    },
+    "P2": {
+      "name": "Small Bump",
+      "qubits": 12,
+      "bitstring": "111010100110",
+      "confidence_pct": 100.0,
+      "method": "statevector"
+    },
+    "P3": {
+      "name": "Tiny Ripple",
+      "qubits": 30,
+      "bitstring": "000110111010100110100001111100",
+      "confidence_pct": 10.1,
+      "method": "mps"
+    },
+    "P4": {
+      "name": "Gentle Mound",
+      "qubits": 40,
+      "bitstring": "0000111011000010110110011000010111001000",
+      "confidence_pct": 22.1,
+      "method": "mps"
+    },
+    "P5": {
+      "name": "Soft Rise",
+      "qubits": 50,
+      "bitstring": "10011000011001010100101101101010000010110011011000",
+      "confidence_pct": 30.1,
+      "method": "pyzx_mps",
+      "depth_before": 29,
+      "depth_after": 6
+    },
+    "P6": {
+      "name": "Low Hill",
+      "qubits": 60,
+      "bitstring": "111011000000000001110101110001101001111011100010100101001101",
+      "confidence_pct": 99.7,
+      "method": "approx_transpile"
+    },
+    "P7": {
+      "name": "Rolling Ridge",
+      "qubits": 42,
+      "bitstring": "101101010100001000100011001011101011000100",
+      "confidence_pct": 41.2,
+      "method": "graph_decomposition",
+      "components": "2 disconnected components"
+    },
+    "P8": {
+      "name": "Bold Peak",
+      "qubits": 58,
+      "bitstring": "0111001100010011111101000101001010100010110010000010000000",
+      "confidence_pct": 31.2,
+      "method": "pyzx_mps",
+      "depth_before": 93,
+      "depth_after": 6
+    },
+    "P9": {
+      "name": "Grand Summit",
+      "qubits": 69,
+      "bitstring": "010001110101001111111110011111111111000010000000111101010111011100011",
+      "confidence_pct": 29.5,
+      "method": "pyzx_mps",
+      "depth_before": 133,
+      "depth_after": 10
+    },
+    "P10": {
+      "name": "Eternal Mountain",
+      "qubits": 56,
+      "bitstring": null,
+      "confidence_pct": null,
+      "method": "unsolved",
+      "notes": "No team solved P10 during the competition. Requires Tensor Network Operator + Unswapping method (~70 min on A100 GPU per IBM Research)."
+    }
+  }
+}
